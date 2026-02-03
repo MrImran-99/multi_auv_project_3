@@ -1,0 +1,28 @@
+# Multi-AUV Autonomous Collaborative Search System
+# Python 3.8+ required
+
+# Core dependencies
+torch>=1.12.0
+numpy>=1.21.0
+scipy>=1.7.0
+
+# Environment
+pettingzoo>=1.22.0
+gymnasium>=0.26.0
+
+# Visualization
+matplotlib>=3.5.0
+
+# Configuration and utilities
+dataclasses-json>=0.5.0
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=3.0.0
+
+# Optional: For GPU acceleration (install separately)
+# pip install torch --index-url https://download.pytorch.org/whl/cu118
+
+# Optional: For video recording
+# pip install moviepy
+# pip install imageio[ffmpeg]
